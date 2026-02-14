@@ -6,7 +6,7 @@
     'author': 'Your Company',
     'website': 'https://yourcompany.com',
     'category': 'Tools',
-    'depends': ['base'],
+    'depends': ['base', 'base_geolocalize'],
     'data': [
         'security/ir.model.access.csv',
         'views/live_location_log.xml',

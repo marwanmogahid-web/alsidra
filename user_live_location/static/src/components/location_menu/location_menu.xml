@@ -5,8 +5,8 @@
     <t>
         <Dropdown position="'bottom-end'" menuClass="`p-2 pb-3`" state="dropdown">
             <button>
-                <i t-if="this.state.isEnabled" class="fa fa-map-marker text-success live_location_enabled" role="img" aria-label="Location"/>
-                <i t-else="" class="fa fa-map-marker text-muted" role="img" aria-label="Location"/>
+                <i t-if="this.state.isEnabled" class="fa fa-map-marker live_location_enabled" role="img" aria-label="Location"/>
+                <i t-else="" class="fa fa-map-marker" role="img" aria-label="Location"/>
             </button>
             <t t-set-slot="content">
                 <div class="o_att_menu_container d-flex flex-column gap-4">
